@@ -1,0 +1,82 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #0a1a2f;
+  z-index: 1000;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  flex-wrap: nowrap;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.logo span {
+  color: gold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 14px;
+
+  flex-wrap: nowrap;
+  white-space: nowrap;
+}
+
+.nav-links li {
+  padding: 8px 16px;
+  border: 1.5px solid gold;
+  border-radius: 20px;
+
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.nav-links li:hover {
+  background-color: gold;
+  color: #000;
+  transform: translateY(-2px);
+}
+
+.contact-btn {
+  background-color: gold;
+  color: #000 !important;
+  font-weight: 600;
+}
+
+.contact-btn:hover {
+  background-color: #ffd700;
+}
+
+body {
+  padding-top: 80px;
+}
